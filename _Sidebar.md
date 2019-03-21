@@ -1,11 +1,11 @@
 # demos parent
 
-## Data structure and algorithm
+* [Data structure and algorithm](https://github.com/Devonmusa/demos-parent/tree/master/algorithm/README.md)
 
-## Java 
+* [Java](https://github.com/Devonmusa/demos-parent/tree/master/java/README.md) 
 
-## Framework
+* [Framework](https://github.com/Devonmusa/demos-parent/tree/master/framework/README.md)
 
-## Middleware
+* [Middleware](https://github.com/Devonmusa/demos-parent/tree/master/middleware/README.md)
 
-## Distrebuted
+* [Distrebuted](https://github.com/Devonmusa/demos-parent/tree/master/distrbuted/README.md)
